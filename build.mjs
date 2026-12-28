@@ -99,7 +99,7 @@ const html = `<!doctype html>
 
   <section id="hello"><h2>Say hi</h2>
     <p>About AI strategy, about games, or because a chess puzzle annoyed you.</p>
-    ${links([['Email me', 'mailto:danyal.mubashir1@gmail.com'], ['LinkedIn', 'https://www.linkedin.com/in/danyal-mubashir'], ['YouTube', 'https://www.youtube.com/@simulatedseeds'], ['Discord', 'https://discord.gg/SkzYmR8vNn'], ['GitHub', 'https://github.com/DanyalMubashir']])}
+    ${links([['Email me', 'mailto:danyal.mubashir1@gmail.com'], ['LinkedIn', 'https://www.linkedin.com/in/danyal-mubashir'], ['GitHub', 'https://github.com/DanyalMubashir']])}
   </section>
 
   <section id="seeds">${shot('tails', 'Tails: the other side of the coin at night, with a giant television for Simulated Seeds, a giant arcade machine for Xeurik Games, and small seed-shaped agents at work')}<h2>Simulated Seeds</h2>

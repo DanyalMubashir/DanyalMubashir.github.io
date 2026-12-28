@@ -13,7 +13,7 @@ export const PLACES = [
   { id: 'fast', side: 0, name: 'FAST', sub: 'my first degree', x: 5, z: -1.7, c: '#e5583a', stand: [3.6, 0.6], tag: [9.6, 2.4], zoom: 7.6, look: 1.5 },
   { id: 'souch', side: 0, name: 'Souch', sub: 'the startup that didn’t make it', x: -4.8, z: 2.7, c: GOLD, stand: [-2.9, 4.4], tag: [-9.5, 0.4, 4], zoom: 7.6, look: 1.5 },
   { id: 'mozziki', side: 0, name: 'Mozziki', sub: 'the one I sold', x: 2.3, z: 5.5, c: MINT, drop: [0.95, 1.7], stand: [0.6, 5], tag: [7.6, -0.9, 6.7], zoom: 5.8, look: 0.8 },
-  { id: 'hello', side: 0, name: 'Say hi', sub: 'email, LinkedIn, Discord', x: 5.7, z: 2.8, c: PINK, drop: [0.5, 1.3], stand: [3.9, 3.2], tag: [9.7, 0.9, 3.3], zoom: 6.6, look: 1.3 },
+  { id: 'hello', side: 0, name: 'Say hi', sub: 'email, LinkedIn, GitHub', x: 5.7, z: 2.8, c: PINK, drop: [0.5, 1.3], stand: [3.9, 3.2], tag: [9.7, 0.9, 3.3], zoom: 6.6, look: 1.3 },
   { id: 'seeds', side: 1, name: 'Simulated Seeds', sub: 'my YouTube channel', x: -3.7, z: -3.1, c: RED, stand: [-1.9, 0.3], tag: [-8.6, 4.3], zoom: 9, look: 2.1 },
   { id: 'arcade', side: 1, name: 'Xeurik Games', sub: 'eight games I made', x: 3.6, z: -2.4, c: GOLD, stand: [1.4, 2.2], tag: [8.8, 4.6], zoom: 10.4, look: 2.4 },
   { id: 'bench', side: 1, name: 'Workbench', sub: 'open source and odd projects', x: -4.5, z: 2.9, c: MINT, stand: [-2.2, 4], tag: [-9.4, 0.7, 4], zoom: 6.8, look: 1.2 },
