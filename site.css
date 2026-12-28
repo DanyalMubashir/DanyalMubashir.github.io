@@ -40,6 +40,6 @@ h3{font-size:21px;line-height:1.25;margin-top:30px}.in>h3:first-child{margin-top
  .tag{padding:6px 11px 7px}.tag b{font-size:14.5px}.tag span{display:none}#bubble{max-width:min(330px,calc(100vw - 24px))}
  #sheet{left:0;top:auto;width:auto;height:66%;border-left:0;border-top:3px solid var(--ink);transform:translateY(103%)}.band{padding:14px 18px 12px;align-items:center}.band h2{font-size:23px}.in{padding:22px 18px 40px}.lede{padding-right:0}#page section{margin-top:64px}
 }
-@media(max-width:360px){.me{font-size:15px;padding-top:14px}#tools{gap:12px}#tools button{font-size:14.5px}}
+@media(max-width:360px){.me{font-size:13.5px;padding-top:15px}#tools{gap:10px}#tools button{font-size:14.5px}}
 @media(max-height:480px){.tag span,#toss span{display:none}#toss{left:auto;right:20px;transform:none}#toss:active,.tossing #toss{transform:translateY(6px)}}
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;scroll-behavior:auto!important}}
