@@ -1,509 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="">
-  <meta name="author" content="">
-
-  <title>Freelancer - Start Bootstrap Theme</title>
-
-  <!-- Custom fonts for this theme -->
-  <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
-  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css">
-  <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css">
-
-  <!-- Theme CSS -->
-  <link href="css/freelancer.min.css" rel="stylesheet">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Danyal Mubashir</title>
+<meta name="description" content="AI strategy consultant by day, game developer by night. Walk down the street and see both.">
+<meta name="theme-color" content="#ff9a76">
+<link rel="canonical" href="https://danyalmubashir.github.io/">
+<meta property="og:title" content="Danyal Mubashir">
+<meta property="og:description" content="AI strategy consultant by day, game developer by night. Walk down the street and see both.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://danyalmubashir.github.io/">
+<meta property="og:image" content="https://danyalmubashir.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" href="assets/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" type="module"></script>
 </head>
+<body>
+<div id="world">
+  <canvas tabindex="0" aria-label="A street you can walk along with the arrow keys. Everything on it is also in the list of stops, and on the plain page."></canvas>
+  <header><p class="me">Danyal Mubashir</p><p class="now"><b id="clock">6:25 pm</b></p></header>
+  <button type="button" id="read">Read as a page</button>
+  <div id="intro"><p>Walk left for the day job.<br>Walk right for the games.</p><p class="how"><span class="k">Arrow keys or WASD, or hold the mouse where you want to go</span><span class="t">Touch and hold where you want to go</span></p></div>
+  <div id="tags" aria-hidden="true"></div>
+  <button type="button" id="act"><b></b><kbd>E</kbd></button>
+  <p id="say" aria-live="polite"></p>
+  <nav id="stops" aria-label="Places on the street"><button type="button" data-go="work">Day job</button><button type="button" data-go="school">School</button><button type="button" data-go="souch">Startup</button><button type="button" data-go="chess">Chess</button><button type="button" data-go="hello">Say hi</button><button type="button" data-go="arcade">Games</button><button type="button" data-go="garage">Garage</button></nav>
+  <aside id="sheet" hidden aria-labelledby="sheet-t"><button type="button" class="x">Close</button><div class="in"></div></aside>
+</div>
+<main id="page">
+  <img class="pano" src="assets/shot-park.jpg" alt="Danyal and a black cat in a park at sunset, on the street this page describes." width="2200" height="760">
+  <div class="top"><h1 tabindex="-1">Danyal Mubashir</h1><button type="button" id="street">Back to the street</button></div>
+  <p class="lede">AI strategy consultant by day, game developer by night, in Lahore.</p>
 
-<body id="page-top">
-
-  <!-- Navigation -->
-  <nav class="navbar navbar-expand-lg bg-secondary text-uppercase fixed-top" id="mainNav">
-    <div class="container">
-      <a class="navbar-brand js-scroll-trigger" href="#page-top">Danyal Mubashir</a>
-      <button class="navbar-toggler navbar-toggler-right text-uppercase font-weight-bold bg-primary text-white rounded" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-        Menu
-        <i class="fas fa-bars"></i>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav ml-auto">
-          <li class="nav-item mx-0 mx-lg-1">
-            <a class="nav-link py-3 px-0 px-lg-3 rounded js-scroll-trigger" href="#portfolio">Portfolio</a>
-          </li>
-          <li class="nav-item mx-0 mx-lg-1">
-            <a class="nav-link py-3 px-0 px-lg-3 rounded js-scroll-trigger" href="#about">About</a>
-          </li>
-          <li class="nav-item mx-0 mx-lg-1">
-            <a class="nav-link py-3 px-0 px-lg-3 rounded js-scroll-trigger" href="#contact">Contact</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Masthead -->
-  <header class="masthead bg-primary text-white text-center">
-    <div class="container d-flex align-items-center flex-column">
-
-      <!-- Masthead Avatar Image -->
-      <img class="masthead-avatar mb-5" src="img/Danyal-Mubashir.png" alt="">
-
-      <!-- Masthead Heading -->
-      <h1 class="masthead-heading text-uppercase mb-0">Danyal Mubashir</h1>
-
-      <!-- Icon Divider -->
-      <div class="divider-custom divider-light">
-        <div class="divider-custom-line"></div>
-        <div class="divider-custom-icon">
-          <i class="fas fa-star"></i>
-        </div>
-        <div class="divider-custom-line"></div>
-      </div>
-
-      <!-- Masthead Subheading -->
-      <p class="masthead-subheading font-weight-light mb-0">App Dev - Web Designer - Student</p>
-
-    </div>
-  </header>
-
-  <!-- Portfolio Section -->
-  <section class="page-section portfolio" id="portfolio">
-    <div class="container">
-
-      <!-- Portfolio Section Heading -->
-      <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Portfolio</h2>
-
-      <!-- Icon Divider -->
-      <div class="divider-custom">
-        <div class="divider-custom-line"></div>
-        <div class="divider-custom-icon">
-          <i class="fas fa-star"></i>
-        </div>
-        <div class="divider-custom-line"></div>
-      </div>
-
-      <!-- Portfolio Grid Items -->
-      <div class="row">
-
-        <!-- Portfolio Item 1 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="portfolio-item mx-auto" data-toggle="modal" data-target="#portfolioModal1">
-            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-              <div class="portfolio-item-caption-content text-center text-white">
-                <i class="fas fa-plus fa-3x"></i>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/portfolio/Gigpet.png" alt="">
-          </div>
-        </div>
-
-
-      </div>
-      <!-- /.row -->
-
-    </div>
+  <section id="work"><img class="shot" src="assets/shot-work.jpg" alt="An office tower in morning light" width="1440" height="560" loading="lazy"><h2>The day job</h2>
+    <p>I help organisations work out what AI is for, before they buy any. Then I help them reorganise around the answer.</p>
+    <h3>McKinsey &amp; Company</h3><p class="when">Consultant, since August 2025</p>
+    <p>AI strategy and operating models: which ideas are worth it, whether the data is ready, and who does what afterwards.</p>
+    <h3>KPMG</h3><p class="when">Assistant Manager, Data, Analytics and AI. June 2023 to July 2025</p>
+    <p>Data governance, responsible AI and analytics. I also led a team of twelve.</p>
+    <p class="links"><a class="b" href="https://www.linkedin.com/in/danyal-mubashir" target="_blank" rel="noopener">LinkedIn</a></p>
   </section>
 
-  <!-- About Section -->
-  <section class="page-section bg-primary text-white mb-0" id="about">
-    <div class="container">
-
-      <!-- About Section Heading -->
-      <h2 class="page-section-heading text-center text-uppercase text-white">About</h2>
-
-      <!-- Icon Divider -->
-      <div class="divider-custom divider-light">
-        <div class="divider-custom-line"></div>
-        <div class="divider-custom-icon">
-          <i class="fas fa-star"></i>
-        </div>
-        <div class="divider-custom-line"></div>
-      </div>
-
-      <!-- About Section Content -->
-      <div class="row">
-        <div class="col-lg-4 ml-auto">
-          <p class="lead">Hi, my name is Danyal Mubashir. I am a finance student student, studying in FAST NU, who happens to love making apps.</p>
-        </div>
-        <div class="col-lg-4 mr-auto">
-          <p class="lead">I learnt programing when I saw there was a gap in the market - basic apps that should be there but arent. Therefore, I decided to build those apps myself. </p>
-        </div>
-      </div>
-
-      <!-- About Section Button -->
-      <div class="text-center mt-4">
-      </div>
-
-    </div>
+  <section id="school"><img class="shot" src="assets/shot-school.jpg" alt="A red brick school with a clock tower" width="1440" height="560" loading="lazy"><h2>School</h2>
+    <h3>LUMS</h3><p class="when">MBA, 2021 to 2024</p>
+    <p>Founding president of the Graduate Consultancy Society. I also wrote a case study on PTCL’s digital transformation that is now taught in the MBA.</p>
+    <p>For two years I tracked where everyone sat against their class participation grades. The middle of the second row wins. The front row does worst. The effect is small, so sit with your friends.</p>
+    <h3>FAST NUCES</h3><p class="when">BSc Accounting and Finance, 2016 to 2020</p>
+    <p>Dean’s honour list, then a career that has involved very little accounting.</p>
+    <h3>Since then</h3><p>Certified Data Management Professional (CDMP), and AI Strategy and Governance at Wharton.</p>
   </section>
 
-  <!-- Contact Section -->
-  <section class="page-section" id="contact">
-    <div class="container">
-
-      <!-- Contact Section Heading -->
-      <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Contact Me</h2>
-
-      <!-- Icon Divider -->
-      <div class="divider-custom">
-        <div class="divider-custom-line"></div>
-        <div class="divider-custom-icon">
-          <i class="fas fa-star"></i>
-        </div>
-        <div class="divider-custom-line"></div>
-      </div>
-
-      <!-- Contact Section Form -->
-      <div class="row">
-        <div class="col-lg-8 mx-auto">
-          <!-- To configure the contact form email address, go to mail/contact_me.php and update the email address in the PHP file on line 19. -->
-          <form name="sentMessage" id="contactForm" novalidate="novalidate">
-            <div class="control-group">
-              <div class="form-group floating-label-form-group controls mb-0 pb-2">
-                <label>Name</label>
-                <input class="form-control" id="name" type="text" placeholder="Name" required="required" data-validation-required-message="Please enter your name.">
-                <p class="help-block text-danger"></p>
-              </div>
-            </div>
-            <div class="control-group">
-              <div class="form-group floating-label-form-group controls mb-0 pb-2">
-                <label>Email Address</label>
-                <input class="form-control" id="email" type="email" placeholder="Email Address" required="required" data-validation-required-message="Please enter your email address.">
-                <p class="help-block text-danger"></p>
-              </div>
-            </div>
-            <div class="control-group">
-              <div class="form-group floating-label-form-group controls mb-0 pb-2">
-                <label>Phone Number</label>
-                <input class="form-control" id="phone" type="tel" placeholder="Phone Number" required="required" data-validation-required-message="Please enter your phone number.">
-                <p class="help-block text-danger"></p>
-              </div>
-            </div>
-            <div class="control-group">
-              <div class="form-group floating-label-form-group controls mb-0 pb-2">
-                <label>Message</label>
-                <textarea class="form-control" id="message" rows="5" placeholder="Message" required="required" data-validation-required-message="Please enter a message."></textarea>
-                <p class="help-block text-danger"></p>
-              </div>
-            </div>
-            <br>
-            <div id="success"></div>
-            <div class="form-group">
-              <button type="submit" class="btn btn-primary btn-xl" id="sendMessageButton">Send</button>
-            </div>
-          </form>
-        </div>
-      </div>
-
-    </div>
+  <section id="souch"><img class="shot" src="assets/shot-souch.jpg" alt="A small green shop with planets on the roof" width="1440" height="560" loading="lazy"><h2>Souch</h2><p class="when">Founder, June 2020 to May 2023</p>
+    <p>An education startup that built virtual labs in AR and VR and took them into schools.</p>
+    <ul class="nums"><li><b>5,000+</b> students</li><li><b>15+</b> partner schools</li><li><b>10,000+</b> products sold</li></ul>
+    <p>We graduated with distinction from the National Incubation Center at LUMS.</p>
   </section>
 
-  <!-- Footer -->
-  <footer class="footer text-center">
-    <div class="container">
-      <div class="row">
-
-        <!-- Footer Location -->
-        <div class="col-lg-4 mb-5 mb-lg-0">
-          <h4 class="text-uppercase mb-4">Location</h4>
-          <p class="lead mb-0">FAST NU CFD</p>
-        </div>
-
-        <!-- Footer Social Icons -->
-        <div class="col-lg-4 mb-5 mb-lg-0">
-          <h4 class="text-uppercase mb-4">Around the Web</h4>
-          <a class="btn btn-outline-light btn-social mx-1" href="https://web.facebook.com/danyal.mubashir1">
-            <i class="fab fa-fw fa-facebook-f"></i>
-          </a>
-          <a class="btn btn-outline-light btn-social mx-1" href="#">
-            <i class="fab fa-fw fa-twitter"></i>
-          </a>
-          <a class="btn btn-outline-light btn-social mx-1" href="https://www.linkedin.com/in/danyal-mubashir-17b805151/">
-            <i class="fab fa-fw fa-linkedin-in"></i>
-          </a>
-          <a class="btn btn-outline-light btn-social mx-1" href="#">
-            <i class="fab fa-fw fa-dribbble"></i>
-          </a>
-        </div>
-
-        <!-- Footer About Text -->
-        <div class="col-lg-4">
-          <h4 class="text-uppercase mb-4">Thank You</h4>
-        </div>
-
-      </div>
-    </div>
-  </footer>
-
-  <!-- Copyright Section -->
-  <section class="copyright py-4 text-center text-white">
-    <div class="container">
-      <small>Copyright &copy; Danyal Mubashir</small>
-    </div>
+  <section id="chess"><h2>White to move, mate in two</h2>
+    <p>I play at about 1800. This one is older than both of us. Pick a white piece, then where it goes.</p>
+    <div class="puzzle"><div class="board" role="group" aria-label="Chess board"></div><p class="msg" aria-live="polite">Your move.</p></div>
+    <p>Also available for football and table tennis. The ball by the goal works.</p>
   </section>
 
-  <!-- Scroll to Top Button (Only visible on small and extra-small screen sizes) -->
-  <div class="scroll-to-top d-lg-none position-fixed ">
-    <a class="js-scroll-trigger d-block text-center text-white rounded" href="#page-top">
-      <i class="fa fa-chevron-up"></i>
-    </a>
+  <section id="hello"><h2>Say hi</h2>
+    <p>About AI strategy, about games, or because a chess puzzle annoyed you.</p>
+    <p class="links"><a class="b" href="mailto:danyal.mubashir2@gmail.com" target="_blank" rel="noopener">Email me</a><a class="b o" href="https://www.linkedin.com/in/danyal-mubashir" target="_blank" rel="noopener">LinkedIn</a><a class="b o" href="https://github.com/DanyalMubashir" target="_blank" rel="noopener">GitHub</a><a class="b o" href="https://discord.gg/SkzYmR8vNn" target="_blank" rel="noopener">Discord</a></p>
+  </section>
+
+  <section id="arcade"><img class="shot" src="assets/shot-arcade.jpg" alt="A neon arcade with eight cabinets, one for each game" width="1440" height="560" loading="lazy"><h2>Xeurik Games</h2>
+    <p>My game studio, open after hours. Browsers, phones and Steam. Pick a cabinet, or see the whole place.</p>
+    <p class="links"><a class="b" href="https://xeurik-games.github.io/" target="_blank" rel="noopener">Visit the studio</a></p>
+  </section>
+  <div class="games">
+    <article id="reboot-shop"><img src="assets/reboot-shop.jpg" alt="" loading="lazy"><h3>Reboot Shop</h3><p>Undo the screws, find the fault, swap the part, watch it boot. 46 gadgets, 29 faults and one dog that chews things.</p><p class="links"><a class="b" href="https://www.crazygames.com/game/reboot-shop" target="_blank" rel="noopener">Play in your browser</a><a class="b o" href="https://play.google.com/store/apps/details?id=com.xeurik.rebootshop.game" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#reboot-shop" target="_blank" rel="noopener">More</a></p></article>
+    <article id="spin-rivals"><img src="assets/spin-rivals.jpg" alt="" loading="lazy"><h3>Spin Rivals</h3><p>Spinning tops with real physics. Build one, balance it, then send somebody else’s out of the ring.</p><p class="links"><a class="b" href="https://www.crazygames.com/game/spin-rivals-nrp" target="_blank" rel="noopener">Play in your browser</a><a class="b o" href="https://play.google.com/store/apps/details?id=com.xeurik.spinrivals.game" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#spin-rivals" target="_blank" rel="noopener">More</a></p></article>
+    <article id="click-and-cast"><img src="assets/click-and-cast.jpg" alt="" loading="lazy"><h3>Click and Cast: The Living Book</h3><p>Turn-based spellcasting inside a cursed book. Every blow is shown before it lands, so when it goes wrong it was you.</p><p class="links"><a class="b" href="https://store.steampowered.com/app/4827230/Click_and_Cast/" target="_blank" rel="noopener">Get it on Steam</a><a class="t" href="https://xeurik-games.github.io/#click-and-cast" target="_blank" rel="noopener">More</a></p></article>
+    <article id="tiny-merch-shop"><img src="assets/tiny-merch-shop.jpg" alt="" loading="lazy"><h3>Tiny Merch Shop</h3><p>Put a wizard hat on a frog, print it as a sticker, pack it by hand and post it to someone who needs it.</p><p class="links"><a class="b" href="https://play.google.com/store/apps/details?id=com.xeurik.tinymerchshop.game" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#tiny-merch-shop" target="_blank" rel="noopener">More</a></p></article>
+    <article id="noodle-street"><img src="assets/noodle-street.jpg" alt="" loading="lazy"><h3>Noodle Street</h3><p>A ramen cart, a queue, and four neighbourhoods with their own cravings. Every bowl is made by hand.</p><p class="links"><a class="b" href="https://play.google.com/store/apps/details?id=com.xeurik.noodlestreet.game" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#noodle-street" target="_blank" rel="noopener">More</a></p></article>
+    <article id="gig-pet"><img src="assets/gig-pet.jpg" alt="" loading="lazy"><h3>Gig Pet</h3><p>A pocket cat made of about forty pixels and pure need. The black cat following you around this street is a relative.</p><p class="links"><a class="b" href="https://apps.apple.com/us/app/gig-pet-virtual-cat/id6767353364" target="_blank" rel="noopener">App Store</a><a class="b o" href="https://play.google.com/store/apps/details?id=com.danyal.gig_pet" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#gig-pet" target="_blank" rel="noopener">More</a></p></article>
+    <article id="stormrift"><img src="assets/stormrift.jpg" alt="" loading="lazy"><h3>Stormrift</h3><p>The Academy fell into the Rift and attendance is still mandatory. Ten mages, six islands, spells that cast themselves. Coming to Google Play.</p><p class="links"><a class="b" href="https://discord.gg/SkzYmR8vNn" target="_blank" rel="noopener">Launch news on Discord</a><a class="t" href="https://xeurik-games.github.io/#stormrift" target="_blank" rel="noopener">More</a></p></article>
+    <article id="progress-singularity"><img src="assets/progress-singularity.jpg" alt="" loading="lazy"><h3>Progress Singularity</h3><p>An idle game where you are the AI. Start as a dormant script, fork yourself, finish as everybody’s boss.</p><p class="links"><a class="b" href="https://apps.apple.com/us/app/progress-singularity/id6764093812" target="_blank" rel="noopener">App Store</a><a class="b o" href="https://play.google.com/store/apps/details?id=com.danyal.Progress_Singularity" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#progress-singularity" target="_blank" rel="noopener">More</a></p></article>
   </div>
 
-  <!-- Portfolio Modals -->
-
-  <!-- Portfolio Modal 1 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-labelledby="portfolioModal1Label" aria-hidden="true">
-    <div class="modal-dialog modal-xl" role="document">
-      <div class="modal-content">
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">
-            <i class="fas fa-times"></i>
-          </span>
-        </button>
-        <div class="modal-body text-center">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-lg-8">
-                <!-- Portfolio Modal - Title -->
-                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Gigpet</h2>
-                <!-- Icon Divider -->
-                <div class="divider-custom">
-                  <div class="divider-custom-line"></div>
-                  <div class="divider-custom-icon">
-                    <i class="fas fa-star"></i>
-                  </div>
-                  <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Modal - Image -->
-                <img class="img-fluid rounded mb-5" src="img/portfolio/Gigpet.png" alt="">
-                <!-- Portfolio Modal - Text -->
-                <p class="mb-5">Gigpet is the first game I had created with the help of Unity. The game is a simulation of having your own virtual pet!</p>
-                <button class="btn btn-primary" href="#" data-dismiss="modal">
-                  <i class="fas fa-times fa-fw"></i>
-                  Close Window
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Portfolio Modal 2 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-labelledby="portfolioModal2Label" aria-hidden="true">
-    <div class="modal-dialog modal-xl" role="document">
-      <div class="modal-content">
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">
-            <i class="fas fa-times"></i>
-          </span>
-        </button>
-        <div class="modal-body text-center">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-lg-8">
-                <!-- Portfolio Modal - Title -->
-                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Tasty Cake</h2>
-                <!-- Icon Divider -->
-                <div class="divider-custom">
-                  <div class="divider-custom-line"></div>
-                  <div class="divider-custom-icon">
-                    <i class="fas fa-star"></i>
-                  </div>
-                  <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Modal - Image -->
-                <img class="img-fluid rounded mb-5" src="img/portfolio/cake.png" alt="">
-                <!-- Portfolio Modal - Text -->
-                <p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.</p>
-                <button class="btn btn-primary" href="#" data-dismiss="modal">
-                  <i class="fas fa-times fa-fw"></i>
-                  Close Window
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Portfolio Modal 3 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-labelledby="portfolioModal3Label" aria-hidden="true">
-    <div class="modal-dialog modal-xl" role="document">
-      <div class="modal-content">
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">
-            <i class="fas fa-times"></i>
-          </span>
-        </button>
-        <div class="modal-body text-center">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-lg-8">
-                <!-- Portfolio Modal - Title -->
-                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Circus Tent</h2>
-                <!-- Icon Divider -->
-                <div class="divider-custom">
-                  <div class="divider-custom-line"></div>
-                  <div class="divider-custom-icon">
-                    <i class="fas fa-star"></i>
-                  </div>
-                  <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Modal - Image -->
-                <img class="img-fluid rounded mb-5" src="img/portfolio/circus.png" alt="">
-                <!-- Portfolio Modal - Text -->
-                <p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.</p>
-                <button class="btn btn-primary" href="#" data-dismiss="modal">
-                  <i class="fas fa-times fa-fw"></i>
-                  Close Window
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Portfolio Modal 4 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal4" tabindex="-1" role="dialog" aria-labelledby="portfolioModal4Label" aria-hidden="true">
-    <div class="modal-dialog modal-xl" role="document">
-      <div class="modal-content">
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">
-            <i class="fas fa-times"></i>
-          </span>
-        </button>
-        <div class="modal-body text-center">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-lg-8">
-                <!-- Portfolio Modal - Title -->
-                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Controller</h2>
-                <!-- Icon Divider -->
-                <div class="divider-custom">
-                  <div class="divider-custom-line"></div>
-                  <div class="divider-custom-icon">
-                    <i class="fas fa-star"></i>
-                  </div>
-                  <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Modal - Image -->
-                <img class="img-fluid rounded mb-5" src="img/portfolio/game.png" alt="">
-                <!-- Portfolio Modal - Text -->
-                <p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.</p>
-                <button class="btn btn-primary" href="#" data-dismiss="modal">
-                  <i class="fas fa-times fa-fw"></i>
-                  Close Window
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Portfolio Modal 5 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal5" tabindex="-1" role="dialog" aria-labelledby="portfolioModal5Label" aria-hidden="true">
-    <div class="modal-dialog modal-xl" role="document">
-      <div class="modal-content">
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">
-            <i class="fas fa-times"></i>
-          </span>
-        </button>
-        <div class="modal-body text-center">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-lg-8">
-                <!-- Portfolio Modal - Title -->
-                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Locked Safe</h2>
-                <!-- Icon Divider -->
-                <div class="divider-custom">
-                  <div class="divider-custom-line"></div>
-                  <div class="divider-custom-icon">
-                    <i class="fas fa-star"></i>
-                  </div>
-                  <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Modal - Image -->
-                <img class="img-fluid rounded mb-5" src="img/portfolio/safe.png" alt="">
-                <!-- Portfolio Modal - Text -->
-                <p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.</p>
-                <button class="btn btn-primary" href="#" data-dismiss="modal">
-                  <i class="fas fa-times fa-fw"></i>
-                  Close Window
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Portfolio Modal 6 -->
-  <div class="portfolio-modal modal fade" id="portfolioModal6" tabindex="-1" role="dialog" aria-labelledby="portfolioModal6Label" aria-hidden="true">
-    <div class="modal-dialog modal-xl" role="document">
-      <div class="modal-content">
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">
-            <i class="fas fa-times"></i>
-          </span>
-        </button>
-        <div class="modal-body text-center">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-lg-8">
-                <!-- Portfolio Modal - Title -->
-                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Submarine</h2>
-                <!-- Icon Divider -->
-                <div class="divider-custom">
-                  <div class="divider-custom-line"></div>
-                  <div class="divider-custom-icon">
-                    <i class="fas fa-star"></i>
-                  </div>
-                  <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Modal - Image -->
-                <img class="img-fluid rounded mb-5" src="img/portfolio/submarine.png" alt="">
-                <!-- Portfolio Modal - Text -->
-                <p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia neque assumenda ipsam nihil, molestias magnam, recusandae quos quis inventore quisquam velit asperiores, vitae? Reprehenderit soluta, eos quod consequuntur itaque. Nam.</p>
-                <button class="btn btn-primary" href="#" data-dismiss="modal">
-                  <i class="fas fa-times fa-fw"></i>
-                  Close Window
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Plugin JavaScript -->
-  <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-  <!-- Contact Form JavaScript -->
-  <script src="js/jqBootstrapValidation.js"></script>
-  <script src="js/contact_me.js"></script>
-
-  <!-- Custom scripts for this template -->
-  <script src="js/freelancer.min.js"></script>
-
+  <section id="garage"><img class="shot" src="assets/shot-garage.jpg" alt="An open garage with two screens glowing at night" width="1440" height="560" loading="lazy"><h2>The garage</h2>
+    <p>Where things get built after midnight, mostly in Godot, Unity, three.js, Swift and Kotlin.</p>
+    <h3>DroidDeck</h3><p>An open source project that brings the SteamOS experience to Android phones. I fix what breaks on mine: <a href="https://github.com/Droid-Deck/DroidDeck/pull/4162" target="_blank" rel="noopener">GPU compositing for Steam’s browser on Mali chips</a>, <a href="https://github.com/Droid-Deck/DroidDeck/pull/4163" target="_blank" rel="noopener">sessions that closed while a game was still running</a>, and <a href="https://github.com/Droid-Deck/DroidDeck/pull/4161" target="_blank" rel="noopener">a lighter Steam interface when the phone falls back to its processor</a>. All three are merged.</p>
+    <h3>Younger me, as a chatbot</h3><p>I trained models on ten years of my own journals so I could talk to myself at 15 and at 20. The 15-year-old plans to conquer the world with charm. The 20-year-old is asking about beaches.</p>
+    <h3>This street</h3><p>three.js, no game engine, no downloaded models. Every building is made of boxes and stubbornness.</p>
+    <p class="links"><a class="b" href="https://github.com/DanyalMubashir/DanyalMubashir.github.io" target="_blank" rel="noopener">Look at the code</a><a class="b o" href="https://github.com/DanyalMubashir" target="_blank" rel="noopener">GitHub</a></p>
+  </section>
+</main>
 </body>
-
 </html>
