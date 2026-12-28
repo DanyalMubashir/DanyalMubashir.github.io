@@ -1,18 +1,19 @@
 # danyalmubashir.github.io
 
-My portfolio is a street. Walk left for the day job, right for the games. The sun sets as you go.
+My portfolio is a coin. Heads is the day job, tails is the games. One button tosses it.
 
-**[Take the walk](https://danyalmubashir.github.io/)** or **[read it as a page](https://danyalmubashir.github.io/?plain)**
+**[Flip it](https://danyalmubashir.github.io/)** or **[read it as a page](https://danyalmubashir.github.io/?plain)**
 
-![Danyal and a black cat in a park at sunset](assets/shot-park.jpg)
+![Tails: an arcade, a glass dome of small creatures, a workbench and a chess table, all standing on a coin](assets/shot-tails.jpg)
 
-Arrow keys or WASD to walk, `E` to look at something, or just hold the mouse (or a finger) where you want to go. The ball works. So does the chess board.
+Click anything to open it. Drag to turn the coin, press `F` to flip it, and use the arrow keys if you'd like to walk about. The football works. So does the chess board.
 
 ## How it's put together
 
-- [three.js](https://threejs.org), no game engine and no downloaded models. `src/kit.js` is a small modelling kit and `src/world.js` builds everything from it.
-- The time of day is a function of where you stand. `src/main.js` blends the sky, sun, fog, lights and window glow from your position.
-- Every word lives in `build.mjs`, which writes `index.html`. That page works without JavaScript or WebGL, and the panels in the street read from the same text.
+- [three.js](https://threejs.org), with no game engine and no downloaded models. `src/kit.js` is a small modelling kit, and `src/world.js` builds both sides of the coin from it.
+- `src/ink.js` does the drawing. One pass lays down flat colour and hatches the shade onto each surface. A second finds the edges and inks over them with an unsteady pen.
+- When nothing is moving, it's drawn twelve times a second.
+- Every word lives in `build.mjs`, which writes `index.html`. That page works without JavaScript or WebGL, and the panels on the coin read from the same text.
 
 ```
 npm install
@@ -20,4 +21,4 @@ npm run build
 python3 -m http.server
 ```
 
-Set in [Gabarito](https://github.com/naipefoundry/gabarito) (SIL Open Font License).
+Set in [Dela Gothic One](https://github.com/syakuzen/DelaGothic) and [Zilla Slab](https://github.com/mozilla/zilla-slab) (SIL Open Font License).

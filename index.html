@@ -4,47 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Danyal Mubashir</title>
-<meta name="description" content="AI strategy consultant by day, game developer by night. Walk down the street and see both.">
-<meta name="theme-color" content="#ff9a76">
+<meta name="description" content="AI strategy consultant by day, making games by night. Two sides of the same coin: flip it.">
+<meta name="theme-color" content="#f5b335">
 <link rel="canonical" href="https://danyalmubashir.github.io/">
 <meta property="og:title" content="Danyal Mubashir">
-<meta property="og:description" content="AI strategy consultant by day, game developer by night. Walk down the street and see both.">
+<meta property="og:description" content="AI strategy consultant by day, making games by night. Two sides of the same coin: flip it.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://danyalmubashir.github.io/">
-<meta property="og:image" content="https://danyalmubashir.github.io/assets/og.jpg">
+<meta property="og:image" content="https://danyalmubashir.github.io/assets/og-coin.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="preload" href="assets/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/dela.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <script src="site.js" type="module"></script>
 </head>
-<body>
+<body data-side="0">
 <div id="world">
-  <canvas tabindex="0" aria-label="A street you can walk along with the arrow keys. Everything on it is also in the list of stops, and on the plain page."></canvas>
-  <header><p class="me">Danyal Mubashir</p><p class="now"><b id="clock">6:25 pm</b></p></header>
-  <button type="button" id="read">Read as a page</button>
-  <div id="intro"><p>Walk left for the day job.<br>Walk right for the games.</p><p class="how"><span class="k">Arrow keys or WASD, or hold the mouse where you want to go</span><span class="t">Touch and hold where you want to go</span></p></div>
-  <div id="tags" aria-hidden="true"></div>
-  <button type="button" id="act"><b></b><kbd>E</kbd></button>
-  <p id="say" aria-live="polite"></p>
-  <nav id="stops" aria-label="Places on the street"><button type="button" data-go="work">Day job</button><button type="button" data-go="school">School</button><button type="button" data-go="souch">Startup</button><button type="button" data-go="chess">Chess</button><button type="button" data-go="hello">Say hi</button><button type="button" data-go="arcade">Games</button><button type="button" data-go="garage">Garage</button></nav>
-  <aside id="sheet" hidden aria-labelledby="sheet-t"><button type="button" class="x">Close</button><div class="in"></div></aside>
+  <canvas aria-hidden="true"></canvas>
+  <header><p class="me">Danyal Mubashir</p><p>AI strategy by day, games by night</p></header>
+  <nav id="tools" aria-label="Shortcuts"><button type="button" id="hi">Say hi</button><button type="button" id="read">Read as a page</button></nav>
+  <nav id="places" aria-label="Places on this side of the coin"></nav>
+  <div id="bubble" hidden><p aria-live="polite"></p><button type="button">Flip the coin</button></div>
+  <button type="button" id="toss"><b>Clock out</b><span>flip to the games</span></button>
+  <aside id="sheet" hidden aria-labelledby="sheet-t"><div class="band"><h2 id="sheet-t" tabindex="-1"></h2><button type="button" class="x">Close</button></div><div class="in"></div></aside>
 </div>
 <main id="page">
-  <img class="pano" src="assets/shot-park.jpg" alt="Danyal and a black cat in a park at sunset, on the street this page describes." width="2200" height="760">
-  <div class="top"><h1 tabindex="-1">Danyal Mubashir</h1><button type="button" id="street">Back to the street</button></div>
-  <p class="lede">AI strategy consultant by day, game developer by night, in Lahore.</p>
+  <div class="top"><h1 tabindex="-1">Danyal Mubashir</h1><button type="button" id="street">Back to the coin</button></div>
+  <p class="lede">AI strategy consultant by day. After hours I make games, and videos about what evolution does when nobody stops it. I live in Lahore.</p>
 
-  <section id="work"><img class="shot" src="assets/shot-work.jpg" alt="An office tower in morning light" width="1440" height="560" loading="lazy"><h2>The day job</h2>
+  <section id="work"><img class="shot" src="assets/shot-heads.jpg" alt="Heads: a coin with two office towers, a school, a giant book of planets and a phone box on it" width="1440" height="760" loading="lazy"><h2>The day job</h2>
     <p>I help organisations work out what AI is for, before they buy any. Then I help them reorganise around the answer.</p>
-    <h3>McKinsey &amp; Company</h3><p class="when">Consultant, since August 2025</p>
+    <h3>McKinsey &amp; Company</h3><p class="when">Consultant, August 2025 to now</p>
     <p>AI strategy and operating models: which ideas are worth it, whether the data is ready, and who does what afterwards.</p>
     <h3>KPMG</h3><p class="when">Assistant Manager, Data, Analytics and AI. June 2023 to July 2025</p>
     <p>Data governance, responsible AI and analytics. I also led a team of twelve.</p>
     <p class="links"><a class="b" href="https://www.linkedin.com/in/danyal-mubashir" target="_blank" rel="noopener">LinkedIn</a></p>
   </section>
 
-  <section id="school"><img class="shot" src="assets/shot-school.jpg" alt="A red brick school with a clock tower" width="1440" height="560" loading="lazy"><h2>School</h2>
+  <section id="school"><h2>School</h2>
     <h3>LUMS</h3><p class="when">MBA, 2021 to 2024</p>
     <p>Founding president of the Graduate Consultancy Society. I also wrote a case study on PTCL’s digital transformation that is now taught in the MBA.</p>
     <p>For two years I tracked where everyone sat against their class participation grades. The middle of the second row wins. The front row does worst. The effect is small, so sit with your friends.</p>
@@ -53,44 +50,60 @@
     <h3>Since then</h3><p>Certified Data Management Professional (CDMP), and AI Strategy and Governance at Wharton.</p>
   </section>
 
-  <section id="souch"><img class="shot" src="assets/shot-souch.jpg" alt="A small green shop with planets on the roof" width="1440" height="560" loading="lazy"><h2>Souch</h2><p class="when">Founder, June 2020 to May 2023</p>
-    <p>An education startup that built virtual labs in AR and VR and took them into schools.</p>
-    <ul class="nums"><li><b>5,000+</b> students</li><li><b>15+</b> partner schools</li><li><b>10,000+</b> products sold</li></ul>
-    <p>We graduated with distinction from the National Incubation Center at LUMS.</p>
+  <section id="souch"><h2>Souch, the one that didn’t make it</h2><p class="when">Founder, June 2020 to May 2023</p>
+    <p>Souch (سوچ) is Urdu for “thought”. The idea was that textbooks are flat and children aren’t: point a phone at the page, and the planet on it stands up and looks at you.</p>
+    <div class="pair"><img src="assets/souch-book.jpg" alt="Cover of Cute Little Planets, AR Adventures: smiling planets rising out of an open book" width="720" height="720" loading="lazy"><img src="assets/souch-earth.jpg" alt="A tablet pointed at a page, with a smiling 3D Earth floating above it" width="720" height="720" loading="lazy"></div>
+    <p>It began with a colouring book where the duck you had just coloured in got up off the paper. It turned into augmented reality books like Cute Little Planets, and then AR labs for schools.</p>
+    <p>NIC Lahore, the National Incubation Center at LUMS, took us into its sixth cohort. I pitched at its investor summit in April 2021, and they <a href="https://lce.lums.edu.pk/cohort-6/" target="_blank" rel="noopener">graduated us with distinction</a>.</p>
+    <ul class="nums"><li><b>10,000+</b> products sold</li><li><b>5,000+</b> students</li><li><b>15+</b> schools</li></ul>
+    <p>And it still didn’t work out. It never grew into the company on my slides, and in 2023 I closed the book on it.</p>
+  </section>
+
+  <section id="hello"><h2>Say hi</h2>
+    <p>About AI strategy, about games, or because a chess puzzle annoyed you.</p>
+    <p class="links"><a class="b" href="mailto:danyal.mubashir2@gmail.com" target="_blank" rel="noopener">Email me</a><a class="b o" href="https://www.linkedin.com/in/danyal-mubashir" target="_blank" rel="noopener">LinkedIn</a><a class="b o" href="https://www.youtube.com/@simulatedseeds" target="_blank" rel="noopener">YouTube</a><a class="b o" href="https://discord.gg/SkzYmR8vNn" target="_blank" rel="noopener">Discord</a><a class="b o" href="https://github.com/DanyalMubashir" target="_blank" rel="noopener">GitHub</a></p>
+  </section>
+
+  <section id="arcade"><img class="shot" src="assets/shot-tails.jpg" alt="Tails: the other side of the coin at night, with an arcade, a glass dome of small creatures, a workbench and a chess table" width="1440" height="760" loading="lazy"><h2>Xeurik Games</h2>
+    <p>My game studio, open after hours. Stormrift is up next.</p>
+    <p class="links"><a class="b" href="https://xeurik-games.github.io/" target="_blank" rel="noopener">Visit the studio</a></p>
+    <div class="games">
+      <article id="reboot-shop"><img src="assets/reboot-shop.jpg" alt="" loading="lazy"><h3>Reboot Shop</h3><p>Undo the screws, find the fault, swap the part, watch it boot. 46 gadgets, 29 faults and one dog that chews things.</p><p class="links"><a class="b" href="https://www.crazygames.com/game/reboot-shop" target="_blank" rel="noopener">Play in your browser</a><a class="b o" href="https://play.google.com/store/apps/details?id=com.xeurik.rebootshop.game" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#reboot-shop" target="_blank" rel="noopener">More</a></p></article>
+      <article id="spin-rivals"><img src="assets/spin-rivals.jpg" alt="" loading="lazy"><h3>Spin Rivals</h3><p>Spinning tops with real physics. Build one, balance it, then send somebody else’s out of the ring.</p><p class="links"><a class="b" href="https://www.crazygames.com/game/spin-rivals-nrp" target="_blank" rel="noopener">Play in your browser</a><a class="b o" href="https://play.google.com/store/apps/details?id=com.xeurik.spinrivals.game" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#spin-rivals" target="_blank" rel="noopener">More</a></p></article>
+      <article id="click-and-cast"><img src="assets/click-and-cast.jpg" alt="" loading="lazy"><h3>Click and Cast: The Living Book</h3><p>Turn-based spellcasting inside a cursed book. Every blow is shown before it lands, so when it goes wrong it was you.</p><p class="links"><a class="b" href="https://store.steampowered.com/app/4827230/Click_and_Cast/" target="_blank" rel="noopener">Get it on Steam</a><a class="t" href="https://xeurik-games.github.io/#click-and-cast" target="_blank" rel="noopener">More</a></p></article>
+      <article id="tiny-merch-shop"><img src="assets/tiny-merch-shop.jpg" alt="" loading="lazy"><h3>Tiny Merch Shop</h3><p>Put a wizard hat on a frog, print it as a sticker, pack it by hand and post it to someone who needs it.</p><p class="links"><a class="b" href="https://play.google.com/store/apps/details?id=com.xeurik.tinymerchshop.game" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#tiny-merch-shop" target="_blank" rel="noopener">More</a></p></article>
+      <article id="noodle-street"><img src="assets/noodle-street.jpg" alt="" loading="lazy"><h3>Noodle Street</h3><p>A ramen cart, a queue, and four neighbourhoods with their own cravings. Every bowl is made by hand.</p><p class="links"><a class="b" href="https://play.google.com/store/apps/details?id=com.xeurik.noodlestreet.game" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#noodle-street" target="_blank" rel="noopener">More</a></p></article>
+      <article id="gig-pet"><img src="assets/gig-pet.jpg" alt="" loading="lazy"><h3>Gig Pet</h3><p>A pocket cat made of about forty pixels and pure need. The one following you around this coin is a relative.</p><p class="links"><a class="b" href="https://apps.apple.com/us/app/gig-pet-virtual-cat/id6767353364" target="_blank" rel="noopener">App Store</a><a class="b o" href="https://play.google.com/store/apps/details?id=com.danyal.gig_pet" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#gig-pet" target="_blank" rel="noopener">More</a></p></article>
+      <article id="stormrift"><img src="assets/stormrift.jpg" alt="" loading="lazy"><h3>Stormrift</h3><p>The Academy fell into the Rift and attendance is still mandatory. Ten mages, six islands, spells that cast themselves. Coming to Google Play.</p><p class="links"><a class="b" href="https://discord.gg/SkzYmR8vNn" target="_blank" rel="noopener">Launch news on Discord</a><a class="t" href="https://xeurik-games.github.io/#stormrift" target="_blank" rel="noopener">More</a></p></article>
+      <article id="progress-singularity"><img src="assets/progress-singularity.jpg" alt="" loading="lazy"><h3>Progress Singularity</h3><p>An idle game where you are the AI. Start as a dormant script, fork yourself, finish as everybody’s boss.</p><p class="links"><a class="b" href="https://apps.apple.com/us/app/progress-singularity/id6764093812" target="_blank" rel="noopener">App Store</a><a class="b o" href="https://play.google.com/store/apps/details?id=com.danyal.Progress_Singularity" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#progress-singularity" target="_blank" rel="noopener">More</a></p></article>
+    </div>
+  </section>
+
+  <section id="seeds"><h2>Simulated Seeds</h2>
+    <p>My YouTube channel. I build small simulated worlds, fill them with animals, bacteria or AI villagers, change one thing, and film what they do about it. They’re simulations, not predictions, which is a relief once you’ve met the villagers.</p>
+    <p class="links"><a class="b" href="https://www.youtube.com/@simulatedseeds" target="_blank" rel="noopener">Watch the channel</a></p>
+    <div class="games">
+      <article><a class="pic" href="https://www.youtube.com/watch?v=o-RN7P74OsU" target="_blank" rel="noopener"><img src="assets/seeds-o-RN7P74OsU.jpg" alt="" width="720" height="405" loading="lazy"><h3>I Let Evolution Design a Predator. Then I Blindfolded It.</h3></a><p>The big one: over 760,000 views.</p></article>
+      <article><a class="pic" href="https://www.youtube.com/watch?v=ObK20OI2INk" target="_blank" rel="noopener"><img src="assets/seeds-ObK20OI2INk.jpg" alt="" width="720" height="405" loading="lazy"><h3>Evolution Turned My Top Predator Into a Rock</h3></a><p>This is the top predator.</p></article>
+      <article><a class="pic" href="https://www.youtube.com/watch?v=tgcHi2QkbJY" target="_blank" rel="noopener"><img src="assets/seeds-tgcHi2QkbJY.jpg" alt="" width="720" height="405" loading="lazy"><h3>I Gave 300 Animals AI Brains. Then I Released a Parasite</h3></a><p>Sorry, everyone.</p></article>
+      <article><a class="pic" href="https://www.youtube.com/watch?v=BjjvCctlmXU" target="_blank" rel="noopener"><img src="assets/seeds-BjjvCctlmXU.jpg" alt="" width="720" height="405" loading="lazy"><h3>I Gave Bacteria Weapons. Then Evolution Built Its Own Army.</h3></a><p>Six armies, one dish.</p></article>
+      <article><a class="pic" href="https://www.youtube.com/watch?v=UX8yzNryK6k" target="_blank" rel="noopener"><img src="assets/seeds-UX8yzNryK6k.jpg" alt="" width="720" height="405" loading="lazy"><h3>My AI Villagers Stole More When I Added Police</h3></a><p>The officer took the bribe.</p></article>
+      <article><a class="pic" href="https://www.youtube.com/watch?v=S_jE-9uSltg" target="_blank" rel="noopener"><img src="assets/seeds-S_jE-9uSltg.jpg" alt="" width="720" height="405" loading="lazy"><h3>I Tried to Delete Cats From an AI Image Generator</h3></a><p>Is this a cat?</p></article>
+    </div>
+  </section>
+
+  <section id="bench"><h2>The workbench</h2>
+    <p>Where the other things get built, mostly in Godot, Unity, three.js, Swift and Kotlin.</p>
+    <h3>DroidDeck</h3><p>An open source project that brings the SteamOS experience to Android phones. I fix what breaks on mine: <a href="https://github.com/Droid-Deck/DroidDeck/pull/4162" target="_blank" rel="noopener">GPU compositing for Steam’s browser on Mali chips</a>, <a href="https://github.com/Droid-Deck/DroidDeck/pull/4163" target="_blank" rel="noopener">sessions that closed while a game was still running</a>, and <a href="https://github.com/Droid-Deck/DroidDeck/pull/4161" target="_blank" rel="noopener">a lighter Steam interface when the phone falls back to its processor</a>. All three are merged.</p>
+    <h3>Younger me, as a chatbot</h3><p>I trained models on ten years of my own journals so I could talk to myself at 15 and at 20. The 15-year-old plans to conquer the world with charm. The 20-year-old is asking about beaches.</p>
+    <h3>This coin</h3><p>three.js, with a small ink renderer I can’t stop fiddling with. No downloaded models.</p>
+    <p class="links"><a class="b" href="https://github.com/DanyalMubashir/DanyalMubashir.github.io" target="_blank" rel="noopener">Look at the code</a><a class="b o" href="https://github.com/DanyalMubashir" target="_blank" rel="noopener">GitHub</a></p>
   </section>
 
   <section id="chess"><h2>White to move, mate in two</h2>
     <p>I play at about 1800. This one is older than both of us. Pick a white piece, then where it goes.</p>
     <div class="puzzle"><div class="board" role="group" aria-label="Chess board"></div><p class="msg" aria-live="polite">Your move.</p></div>
-    <p>Also available for football and table tennis. The ball by the goal works.</p>
-  </section>
-
-  <section id="hello"><h2>Say hi</h2>
-    <p>About AI strategy, about games, or because a chess puzzle annoyed you.</p>
-    <p class="links"><a class="b" href="mailto:danyal.mubashir2@gmail.com" target="_blank" rel="noopener">Email me</a><a class="b o" href="https://www.linkedin.com/in/danyal-mubashir" target="_blank" rel="noopener">LinkedIn</a><a class="b o" href="https://github.com/DanyalMubashir" target="_blank" rel="noopener">GitHub</a><a class="b o" href="https://discord.gg/SkzYmR8vNn" target="_blank" rel="noopener">Discord</a></p>
-  </section>
-
-  <section id="arcade"><img class="shot" src="assets/shot-arcade.jpg" alt="A neon arcade with eight cabinets, one for each game" width="1440" height="560" loading="lazy"><h2>Xeurik Games</h2>
-    <p>My game studio, open after hours. Browsers, phones and Steam. Pick a cabinet, or see the whole place.</p>
-    <p class="links"><a class="b" href="https://xeurik-games.github.io/" target="_blank" rel="noopener">Visit the studio</a></p>
-  </section>
-  <div class="games">
-    <article id="reboot-shop"><img src="assets/reboot-shop.jpg" alt="" loading="lazy"><h3>Reboot Shop</h3><p>Undo the screws, find the fault, swap the part, watch it boot. 46 gadgets, 29 faults and one dog that chews things.</p><p class="links"><a class="b" href="https://www.crazygames.com/game/reboot-shop" target="_blank" rel="noopener">Play in your browser</a><a class="b o" href="https://play.google.com/store/apps/details?id=com.xeurik.rebootshop.game" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#reboot-shop" target="_blank" rel="noopener">More</a></p></article>
-    <article id="spin-rivals"><img src="assets/spin-rivals.jpg" alt="" loading="lazy"><h3>Spin Rivals</h3><p>Spinning tops with real physics. Build one, balance it, then send somebody else’s out of the ring.</p><p class="links"><a class="b" href="https://www.crazygames.com/game/spin-rivals-nrp" target="_blank" rel="noopener">Play in your browser</a><a class="b o" href="https://play.google.com/store/apps/details?id=com.xeurik.spinrivals.game" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#spin-rivals" target="_blank" rel="noopener">More</a></p></article>
-    <article id="click-and-cast"><img src="assets/click-and-cast.jpg" alt="" loading="lazy"><h3>Click and Cast: The Living Book</h3><p>Turn-based spellcasting inside a cursed book. Every blow is shown before it lands, so when it goes wrong it was you.</p><p class="links"><a class="b" href="https://store.steampowered.com/app/4827230/Click_and_Cast/" target="_blank" rel="noopener">Get it on Steam</a><a class="t" href="https://xeurik-games.github.io/#click-and-cast" target="_blank" rel="noopener">More</a></p></article>
-    <article id="tiny-merch-shop"><img src="assets/tiny-merch-shop.jpg" alt="" loading="lazy"><h3>Tiny Merch Shop</h3><p>Put a wizard hat on a frog, print it as a sticker, pack it by hand and post it to someone who needs it.</p><p class="links"><a class="b" href="https://play.google.com/store/apps/details?id=com.xeurik.tinymerchshop.game" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#tiny-merch-shop" target="_blank" rel="noopener">More</a></p></article>
-    <article id="noodle-street"><img src="assets/noodle-street.jpg" alt="" loading="lazy"><h3>Noodle Street</h3><p>A ramen cart, a queue, and four neighbourhoods with their own cravings. Every bowl is made by hand.</p><p class="links"><a class="b" href="https://play.google.com/store/apps/details?id=com.xeurik.noodlestreet.game" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#noodle-street" target="_blank" rel="noopener">More</a></p></article>
-    <article id="gig-pet"><img src="assets/gig-pet.jpg" alt="" loading="lazy"><h3>Gig Pet</h3><p>A pocket cat made of about forty pixels and pure need. The black cat following you around this street is a relative.</p><p class="links"><a class="b" href="https://apps.apple.com/us/app/gig-pet-virtual-cat/id6767353364" target="_blank" rel="noopener">App Store</a><a class="b o" href="https://play.google.com/store/apps/details?id=com.danyal.gig_pet" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#gig-pet" target="_blank" rel="noopener">More</a></p></article>
-    <article id="stormrift"><img src="assets/stormrift.jpg" alt="" loading="lazy"><h3>Stormrift</h3><p>The Academy fell into the Rift and attendance is still mandatory. Ten mages, six islands, spells that cast themselves. Coming to Google Play.</p><p class="links"><a class="b" href="https://discord.gg/SkzYmR8vNn" target="_blank" rel="noopener">Launch news on Discord</a><a class="t" href="https://xeurik-games.github.io/#stormrift" target="_blank" rel="noopener">More</a></p></article>
-    <article id="progress-singularity"><img src="assets/progress-singularity.jpg" alt="" loading="lazy"><h3>Progress Singularity</h3><p>An idle game where you are the AI. Start as a dormant script, fork yourself, finish as everybody’s boss.</p><p class="links"><a class="b" href="https://apps.apple.com/us/app/progress-singularity/id6764093812" target="_blank" rel="noopener">App Store</a><a class="b o" href="https://play.google.com/store/apps/details?id=com.danyal.Progress_Singularity" target="_blank" rel="noopener">Google Play</a><a class="t" href="https://xeurik-games.github.io/#progress-singularity" target="_blank" rel="noopener">More</a></p></article>
-  </div>
-
-  <section id="garage"><img class="shot" src="assets/shot-garage.jpg" alt="An open garage with two screens glowing at night" width="1440" height="560" loading="lazy"><h2>The garage</h2>
-    <p>Where things get built after midnight, mostly in Godot, Unity, three.js, Swift and Kotlin.</p>
-    <h3>DroidDeck</h3><p>An open source project that brings the SteamOS experience to Android phones. I fix what breaks on mine: <a href="https://github.com/Droid-Deck/DroidDeck/pull/4162" target="_blank" rel="noopener">GPU compositing for Steam’s browser on Mali chips</a>, <a href="https://github.com/Droid-Deck/DroidDeck/pull/4163" target="_blank" rel="noopener">sessions that closed while a game was still running</a>, and <a href="https://github.com/Droid-Deck/DroidDeck/pull/4161" target="_blank" rel="noopener">a lighter Steam interface when the phone falls back to its processor</a>. All three are merged.</p>
-    <h3>Younger me, as a chatbot</h3><p>I trained models on ten years of my own journals so I could talk to myself at 15 and at 20. The 15-year-old plans to conquer the world with charm. The 20-year-old is asking about beaches.</p>
-    <h3>This street</h3><p>three.js, no game engine, no downloaded models. Every building is made of boxes and stubbornness.</p>
-    <p class="links"><a class="b" href="https://github.com/DanyalMubashir/DanyalMubashir.github.io" target="_blank" rel="noopener">Look at the code</a><a class="b o" href="https://github.com/DanyalMubashir" target="_blank" rel="noopener">GitHub</a></p>
+    <p>Also available for football and table tennis.</p>
   </section>
 </main>
 </body>
