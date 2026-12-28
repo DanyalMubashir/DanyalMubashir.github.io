@@ -36,7 +36,7 @@ const html = `<!doctype html>
 <meta property="og:description" content="${desc}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://danyalmubashir.github.io/">
-<meta property="og:image" content="https://danyalmubashir.github.io/assets/og-coin.jpg">
+<meta property="og:image" content="https://danyalmubashir.github.io/assets/og-crew.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preload" href="assets/dela.woff2" as="font" type="font/woff2" crossorigin>
@@ -46,33 +46,40 @@ const html = `<!doctype html>
 <body data-side="0">
 <div id="world">
   <canvas aria-hidden="true"></canvas>
-  <header><p class="me">Danyal Mubashir</p><p>AI strategy by day, games by night</p></header>
+  <header><p class="me">Danyal Mubashir</p><p>AI strategy by day, YouTube and games by night</p></header>
   <nav id="tools" aria-label="Shortcuts"><button type="button" id="hi">Say hi</button><button type="button" id="read">Read as a page</button></nav>
+  <div id="crew" aria-hidden="true"></div>
   <nav id="places" aria-label="Places on this side of the coin"></nav>
+  <div id="chat" aria-hidden="true" hidden><b></b> <span></span></div>
   <div id="bubble" hidden><p aria-live="polite"></p><button type="button">Flip the coin</button></div>
-  <button type="button" id="toss"><b>Clock out</b><span>flip to the games</span></button>
-  <aside id="sheet" hidden aria-labelledby="sheet-t"><div class="band"><h2 id="sheet-t" tabindex="-1"></h2><button type="button" class="x">Close</button></div><div class="in"></div></aside>
+  <button type="button" id="toss"><b>Clock out</b><span>flip to YouTube and games</span></button>
+  <aside id="sheet" hidden aria-labelledby="sheet-t"><div class="band"><div><p id="from"></p><h2 id="sheet-t" tabindex="-1"></h2></div><button type="button" class="x">Close</button></div><div class="in"></div></aside>
 </div>
 <main id="page">
   <div class="top"><h1 tabindex="-1">Danyal Mubashir</h1><button type="button" id="street">Back to the coin</button></div>
   <p class="lede">AI strategy consultant by day. After hours I make games, and videos about what evolution does when nobody stops it. I live in Lahore.</p>
 
-  <section id="work">${shot('heads', 'Heads: a coin with two office towers, a school, a giant book of planets and a phone box on it')}<h2>The day job</h2>
+  <section id="mckinsey">${shot('heads', 'Heads: a coin with KPMG, McKinsey, the LUMS library and the FAST Lahore campus on it, a giant book of planets, a typewriter, a phone box, and small seed-shaped agents at work')}<h2>McKinsey &amp; Company</h2><p class="when">Consultant, August 2025 to now</p>
     <p>I help organisations work out what AI is for, before they buy any. Then I help them reorganise around the answer.</p>
-    <h3>McKinsey &amp; Company</h3><p class="when">Consultant, August 2025 to now</p>
-    <p>AI strategy and operating models: which ideas are worth it, whether the data is ready, and who does what afterwards.</p>
-    <h3>KPMG</h3><p class="when">Assistant Manager, Data, Analytics and AI. June 2023 to July 2025</p>
-    <p>Data governance, responsible AI and analytics. I also led a team of twelve.</p>
+    <p>That means AI strategy and operating models: which ideas are worth it, whether the data is ready, and who does what afterwards.</p>
     ${links([['LinkedIn', 'https://www.linkedin.com/in/danyal-mubashir']])}
   </section>
 
-  <section id="school"><h2>School</h2>
-    <h3>LUMS</h3><p class="when">MBA, 2021 to 2024</p>
+  <section id="kpmg"><h2>KPMG</h2><p class="when">Assistant Manager, Data, Analytics and AI. June 2023 to July 2025</p>
+    <p>Data governance, responsible AI and analytics, across Pakistan and the Middle East. I also led a team of twelve.</p>
+    <h3>Before that, Gratia</h3><p class="when">Management Consultant, remote. November 2022 to June 2023</p>
+    <p>Growth strategy and pricing, for a firm in the US.</p>
+  </section>
+
+  <section id="lums"><h2>LUMS</h2><p class="when">MBA, 2021 to 2024</p>
     <p>Founding president of the Graduate Consultancy Society. I also wrote a case study on PTCL’s digital transformation that is now taught in the MBA.</p>
     <p>For two years I tracked where everyone sat against their class participation grades. The middle of the second row wins. The front row does worst. The effect is small, so sit with your friends.</p>
-    <h3>FAST NUCES</h3><p class="when">BSc Accounting and Finance, 2016 to 2020</p>
-    <p>Dean’s honour list, then a career that has involved very little accounting.</p>
     <h3>Since then</h3><p>Certified Data Management Professional (CDMP), and AI Strategy and Governance at Wharton.</p>
+  </section>
+
+  <section id="fast"><h2>FAST NUCES</h2><p class="when">BSc Accounting and Finance, 2016 to 2020</p>
+    <p>Dean’s honour list, then a career that has involved very little accounting.</p>
+    <p>The battlements and marble domes aren’t artistic licence. The Lahore campus really looks like that.</p>
   </section>
 
   <section id="souch"><h2>Souch, the one that didn’t make it</h2><p class="when">Founder, from June 2020</p>
@@ -84,20 +91,18 @@ const html = `<!doctype html>
     <p>And it still didn’t make it. During Covid I dropped it for my MBA, so it never grew into the company on my slides.</p>
   </section>
 
+  <section id="mozziki"><h2>Mozziki, the one I sold</h2><p class="when">Founder, November 2017 to August 2021</p>
+    <p>Before the AI, there was content. Mozziki was my content writing business: two writers, more than a hundred articles, and a long, patient argument with search engines.</p>
+    <ul class="nums"><li><b>100+</b> articles</li><li><b>30,000</b> visitors a month</li><li><b>$200K+</b> in sales from them</li></ul>
+    <p>Then an investor bought it, websites and all.</p>
+  </section>
+
   <section id="hello"><h2>Say hi</h2>
     <p>About AI strategy, about games, or because a chess puzzle annoyed you.</p>
     ${links([['Email me', 'mailto:danyal.mubashir2@gmail.com'], ['LinkedIn', 'https://www.linkedin.com/in/danyal-mubashir'], ['YouTube', 'https://www.youtube.com/@simulatedseeds'], ['Discord', 'https://discord.gg/SkzYmR8vNn'], ['GitHub', 'https://github.com/DanyalMubashir']])}
   </section>
 
-  <section id="arcade">${shot('tails', 'Tails: the other side of the coin at night, with an arcade, a glass dome of small creatures, a workbench and a chess table')}<h2>Xeurik Games</h2>
-    <p>My game studio, open after hours. Stormrift is up next.</p>
-    ${links([['Visit the studio', 'https://xeurik-games.github.io/']])}
-    <div class="games">${games.map(([id, name, copy, l]) => `
-      <article id="${id}"><img src="assets/${id}.jpg" alt="" loading="lazy"><h3>${name}</h3><p>${copy}</p>${links(l, `<a class="t" href="${X}${id}" ${ext}>More</a>`)}</article>`).join('')}
-    </div>
-  </section>
-
-  <section id="seeds"><h2>Simulated Seeds</h2>
+  <section id="seeds">${shot('tails', 'Tails: the other side of the coin at night, with a giant television for Simulated Seeds, a giant arcade machine for Xeurik Games, and small seed-shaped agents at work')}<h2>Simulated Seeds</h2>
     <p>My YouTube channel. I build small simulated worlds, fill them with animals, bacteria or AI villagers, change one thing, and film what they do about it. They’re simulations, not predictions, which is a relief once you’ve met the villagers.</p>
     ${links([['Watch the channel', 'https://www.youtube.com/@simulatedseeds']])}
     <div class="games">${videos.map(([id, name, copy]) => `
@@ -105,16 +110,24 @@ const html = `<!doctype html>
     </div>
   </section>
 
+  <section id="arcade"><h2>Xeurik Games</h2>
+    <p>My game studio, open after hours. Stormrift is up next.</p>
+    ${links([['Visit the studio', 'https://xeurik-games.github.io/']])}
+    <div class="games">${games.map(([id, name, copy, l]) => `
+      <article id="${id}"><img src="assets/${id}.jpg" alt="" loading="lazy"><h3>${name}</h3><p>${copy}</p>${links(l, `<a class="t" href="${X}${id}" ${ext}>More</a>`)}</article>`).join('')}
+    </div>
+  </section>
+
   <section id="bench"><h2>The workbench</h2>
     <p>Where the other things get built, mostly in Godot, Unity, three.js, Swift and Kotlin.</p>
     <h3>DroidDeck</h3><p>An open source project that brings the SteamOS experience to Android phones. I fix what breaks on mine: <a href="https://github.com/Droid-Deck/DroidDeck/pull/4162" ${ext}>GPU compositing for Steam’s browser on Mali chips</a>, <a href="https://github.com/Droid-Deck/DroidDeck/pull/4163" ${ext}>sessions that closed while a game was still running</a>, and <a href="https://github.com/Droid-Deck/DroidDeck/pull/4161" ${ext}>a lighter Steam interface when the phone falls back to its processor</a>. All three are merged.</p>
     <h3>Younger me, as a chatbot</h3><p>I trained models on ten years of my own journals so I could talk to myself at 15 and at 20. The 15-year-old plans to conquer the world with charm. The 20-year-old is asking about beaches.</p>
-    <h3>This coin</h3><p>three.js, with a small ink renderer I can’t stop fiddling with. No downloaded models.</p>
+    <h3>This coin</h3><p>three.js, with a small ink renderer I can’t stop fiddling with. No downloaded models. The fifteen agents are scripted, for now. Please don’t tell them.</p>
     ${links([['Look at the code', 'https://github.com/DanyalMubashir/DanyalMubashir.github.io'], ['GitHub', 'https://github.com/DanyalMubashir']])}
   </section>
 
   <section id="chess"><h2>White to move, mate in two</h2>
-    <p>I play at about 1800. This one is older than both of us. Pick a white piece, then where it goes.</p>
+    <p>This one is older than both of us. Pick a white piece, then where it goes.</p>
     <div class="puzzle"><div class="board" role="group" aria-label="Chess board"></div><p class="msg" aria-live="polite">Your move.</p></div>
     <p>Also available for football and table tennis.</p>
   </section>
